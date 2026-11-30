@@ -1,5 +1,5 @@
 {
- "made": "2026-11-23",
+ "made": "2026-11-30",
  "comics": [
   {
    "external_id": "OL2897798W",
@@ -25,8 +25,8 @@
    "author": "Art Spiegelman",
    "cover_url": "https://covers.openlibrary.org/b/id/10210168-M.jpg?default=false",
    "isbns": [
-    "9780679406419",
-    "9783499224614"
+    "9788806202347",
+    "0140104143"
    ],
    "genres": [
     "comics",
@@ -42,8 +42,8 @@
    "author": "Marjane Satrapi",
    "cover_url": "https://covers.openlibrary.org/b/id/12648921-M.jpg?default=false",
    "isbns": [
-    "9789722531177",
-    "841791014X"
+    "9782844140586",
+    "9782844146762"
    ],
    "genres": [
     "comics",
@@ -60,8 +60,8 @@
    "author": "Brian K. Vaughan",
    "cover_url": "https://covers.openlibrary.org/b/id/15272465-M.jpg?default=false",
    "isbns": [
-    "9781534315631",
-    "1534304045"
+    "1534315632",
+    "9781632152862"
    ],
    "genres": [
     "comics",
@@ -112,8 +112,8 @@
    "author": "Frank Miller",
    "cover_url": "https://covers.openlibrary.org/b/id/798170-M.jpg?default=false",
    "isbns": [
-    "9781563893421",
-    "1401263119"
+    "1401263119",
+    "9781563893414"
    ],
    "genres": [
     "comics",
@@ -212,7 +212,7 @@
    "author": "Brian K. Vaughan",
    "cover_url": "https://covers.openlibrary.org/b/id/798859-M.jpg?default=false",
    "isbns": [
-    "9781401202323",
+    "9781401251512",
     "9781401202019"
    ],
    "genres": [
@@ -223,20 +223,19 @@
    "seed": "Y: The Last Man"
   },
   {
-   "external_id": "OL5973391W",
+   "external_id": "OL5973388W",
    "title": "Hellboy",
    "author": "Mike Mignola",
-   "cover_url": "https://covers.openlibrary.org/b/id/8129289-M.jpg?default=false",
+   "cover_url": "https://covers.openlibrary.org/b/id/6327883-M.jpg?default=false",
    "isbns": [
-    "159307896X",
-    "9781593070922"
+    "9781593070946",
+    "9781569713167"
    ],
    "genres": [
     "comics",
+    "humour",
     "horror",
-    "fantasy",
-    "mystery",
-    "science_fiction"
+    "fantasy"
    ],
    "seed": "Hellboy"
   },
@@ -280,8 +279,8 @@
    "author": "N.D. Stevenson",
    "cover_url": "https://covers.openlibrary.org/b/id/10541789-M.jpg?default=false",
    "isbns": [
-    "0062278231",
-    "2205073826"
+    "9780062278234",
+    "9780062278241"
    ],
    "genres": [
     "comics",
@@ -298,8 +297,8 @@
    "author": "Raina Telgemeier",
    "cover_url": "https://covers.openlibrary.org/b/id/9147132-M.jpg?default=false",
    "isbns": [
-    "9780545132060",
-    "9780545132053"
+    "0545132053",
+    "0545132061"
    ],
    "genres": [
     "comics",
@@ -365,8 +364,8 @@
    "author": "Gene Luen Yang",
    "cover_url": "https://covers.openlibrary.org/b/id/10134498-M.jpg?default=false",
    "isbns": [
-    "1596431520",
-    "9781596431522"
+    "1596433736",
+    "9781596433731"
    ],
    "genres": [
     "comics",
@@ -381,8 +380,8 @@
    "author": "Craig Thompson",
    "cover_url": "https://covers.openlibrary.org/b/id/15167481-M.jpg?default=false",
    "isbns": [
-    "9783941099500",
-    "6058523974"
+    "9780571241323",
+    "0571241328"
    ],
    "genres": [
     "comics",
@@ -486,13 +485,13 @@
    "seed": "Hawkeye"
   },
   {
-   "external_id": "OL19663627W",
+   "external_id": "OL19749617W",
    "title": "Ms. Marvel",
    "author": "G. Willow Wilson",
-   "cover_url": "https://covers.openlibrary.org/b/id/13128470-M.jpg?default=false",
+   "cover_url": "https://covers.openlibrary.org/b/id/13128479-M.jpg?default=false",
    "isbns": [
-    "1302903055",
-    "9781302903053"
+    "1302910787",
+    "9781302910785"
    ],
    "genres": [
     "comics",
@@ -636,8 +635,8 @@
    "author": "Dav Pilkey",
    "cover_url": "https://covers.openlibrary.org/b/id/7894142-M.jpg?default=false",
    "isbns": [
-    "8376867563",
-    "9781407199900"
+    "9781537972381",
+    "054558163X"
    ],
    "genres": [
     "comics",
@@ -744,7 +743,7 @@
    "cover_url": "https://covers.openlibrary.org/b/id/7337268-M.jpg?default=false",
    "isbns": [
     "9781419712173",
-    "9781419748318"
+    "1627656510"
    ],
    "genres": [
     "comics",
@@ -759,8 +758,8 @@
    "author": "Victoria Jamieson",
    "cover_url": "https://covers.openlibrary.org/b/id/11327078-M.jpg?default=false",
    "isbns": [
-    "0698190610",
-    "9780141378992"
+    "9788417108380",
+    "9788364853388"
    ],
    "genres": [
     "comics",
@@ -807,8 +806,8 @@
    "author": "N.D. Stevenson",
    "cover_url": "https://covers.openlibrary.org/b/id/7368687-M.jpg?default=false",
    "isbns": [
-    "9788494425776",
-    "8494506358"
+    "9781480683860",
+    "978-84-944257-7"
    ],
    "genres": [
     "comics",
@@ -872,14 +871,14 @@
    "author": "Mariko Tamaki",
    "cover_url": "https://covers.openlibrary.org/b/id/12293430-M.jpg?default=false",
    "isbns": [
-    "1626722595",
-    "1773063634"
+    "9781773063638",
+    "9781250312846"
    ],
    "genres": [
     "comics",
     "children",
-    "romance",
-    "young_adult"
+    "young_adult",
+    "romance"
    ],
    "seed": "Laura Dean Keeps Breaking Up with Me"
   },
@@ -922,7 +921,7 @@
    "author": "George Takei",
    "cover_url": "https://covers.openlibrary.org/b/id/10552030-M.jpg?default=false",
    "isbns": [
-    "9788575327708",
+    "8575327704",
     "9781603094504"
    ],
    "genres": [
@@ -940,7 +939,7 @@
    "cover_url": "https://covers.openlibrary.org/b/id/9323309-M.jpg?default=false",
    "isbns": [
     "1596435739",
-    "9781906838973"
+    "9781596435735"
    ],
    "genres": [
     "comics",
@@ -1006,8 +1005,8 @@
    "author": "Alan Moore",
    "cover_url": "https://covers.openlibrary.org/b/id/8805707-M.jpg?default=false",
    "isbns": [
-    "1401201180",
-    "1603094377"
+    "1401201172",
+    "140120306X"
    ],
    "genres": [
     "comics",
@@ -1072,8 +1071,8 @@
    "author": "Stan Sakai",
    "cover_url": "https://covers.openlibrary.org/b/id/710296-M.jpg?default=false",
    "isbns": [
-    "1560971460",
-    "9781595823625"
+    "1569716617",
+    "9781560970637"
    ],
    "genres": [
     "comics",
@@ -1214,6 +1213,22 @@
     "dystopian"
    ],
    "seed": "Akira"
+  },
+  {
+   "external_id": "OL20066940W",
+   "title": "Berserk Deluxe Volume 1",
+   "author": "三浦建太郎",
+   "cover_url": "https://covers.openlibrary.org/b/id/8746964-M.jpg?default=false",
+   "isbns": [
+    "9781506711980",
+    "9791370136383"
+   ],
+   "genres": [
+    "manga",
+    "fantasy",
+    "horror"
+   ],
+   "seed": "Berserk"
   },
   {
    "external_id": "OL20172594W",
@@ -1558,17 +1573,16 @@
    "seed": "Spy x Family"
   },
   {
-   "external_id": "OL19747060W",
-   "title": "One-Punch Man 14",
+   "external_id": "OL20715490W",
+   "title": "One-Punch Man, Vol. 20",
    "author": "ONE",
-   "cover_url": "https://covers.openlibrary.org/b/id/15107186-M.jpg?default=false",
+   "cover_url": "https://covers.openlibrary.org/b/id/9396355-M.jpg?default=false",
    "isbns": [
-    "1974700437",
-    "9781974700431"
+    "8418061383",
+    "9788418061387"
    ],
    "genres": [
     "manga",
-    "science_fiction",
     "humour",
     "adventure"
    ],
@@ -1614,8 +1628,8 @@
    "author": "Tite Kubo",
    "cover_url": "https://covers.openlibrary.org/b/id/2806276-M.jpg?default=false",
    "isbns": [
-    "9786055686659",
-    "1591164419"
+    "9788415680789",
+    "2723442276"
    ],
    "genres": [
     "manga",
@@ -1809,8 +1823,8 @@
    "author": "Yasuhiro Nightow",
    "cover_url": "https://covers.openlibrary.org/b/id/7942304-M.jpg?default=false",
    "isbns": [
-    "9781415516966",
-    "1616551054"
+    "9781593070533",
+    "9781415500774"
    ],
    "genres": [
     "manga",
