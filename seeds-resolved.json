@@ -1,5 +1,5 @@
 {
- "made": "2026-11-30",
+ "made": "2026-12-07",
  "comics": [
   {
    "external_id": "OL2897798W",
@@ -459,8 +459,8 @@
    "author": "Grant Morrison",
    "cover_url": "https://covers.openlibrary.org/b/id/11956378-M.jpg?default=false",
    "isbns": [
-    "1401209149",
-    "9781401209148"
+    "140121102X",
+    "9878190153"
    ],
    "genres": [
     "comics",
@@ -635,8 +635,8 @@
    "author": "Dav Pilkey",
    "cover_url": "https://covers.openlibrary.org/b/id/7894142-M.jpg?default=false",
    "isbns": [
-    "9781537972381",
-    "054558163X"
+    "9781338611946",
+    "9781338114164"
    ],
    "genres": [
     "comics",
@@ -889,7 +889,7 @@
    "cover_url": "https://covers.openlibrary.org/b/id/9254455-M.jpg?default=false",
    "isbns": [
     "9781250178145",
-    "1250178134"
+    "1250178142"
    ],
    "genres": [
     "comics",
@@ -1154,8 +1154,8 @@
    "author": "尾田栄一郎",
    "cover_url": "https://covers.openlibrary.org/b/id/1020563-M.jpg?default=false",
    "isbns": [
-    "9786055686420",
-    "9163828995"
+    "1591163641",
+    "9782723433358"
    ],
    "genres": [
     "manga",
@@ -1171,8 +1171,8 @@
    "author": "岸本斉史",
    "cover_url": "https://covers.openlibrary.org/b/id/1020779-M.jpg?default=false",
    "isbns": [
-    "2871294143",
-    "8484492753"
+    "9788416401932",
+    "1421526530"
    ],
    "genres": [
     "manga",
@@ -1628,8 +1628,8 @@
    "author": "Tite Kubo",
    "cover_url": "https://covers.openlibrary.org/b/id/2806276-M.jpg?default=false",
    "isbns": [
-    "9788415680789",
-    "2723442276"
+    "9781591164418",
+    "9861105891"
    ],
    "genres": [
     "manga",
@@ -1850,21 +1850,6 @@
     "art"
    ],
    "seed": "Blue Period"
-  },
-  {
-   "external_id": "OL20044691W",
-   "title": "Your lie in April",
-   "author": "Naoshi Arakawa",
-   "cover_url": null,
-   "isbns": [
-    "9781945054266",
-    "1945054263"
-   ],
-   "genres": [
-    "manga",
-    "romance"
-   ],
-   "seed": "Your Lie in April"
   },
   {
    "external_id": "OL20028572W",
