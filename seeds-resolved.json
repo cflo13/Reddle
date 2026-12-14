@@ -1,5 +1,5 @@
 {
- "made": "2026-12-07",
+ "made": "2026-12-14",
  "comics": [
   {
    "external_id": "OL2897798W",
@@ -42,8 +42,8 @@
    "author": "Marjane Satrapi",
    "cover_url": "https://covers.openlibrary.org/b/id/12648921-M.jpg?default=false",
    "isbns": [
-    "9782844140586",
-    "9782844146762"
+    "2844140793",
+    "8535911626"
    ],
    "genres": [
     "comics",
@@ -112,8 +112,8 @@
    "author": "Frank Miller",
    "cover_url": "https://covers.openlibrary.org/b/id/798170-M.jpg?default=false",
    "isbns": [
-    "1401263119",
-    "9781563893414"
+    "9780930289331",
+    "9781435200852"
    ],
    "genres": [
     "comics",
@@ -348,8 +348,8 @@
    "author": "Shaun Tan",
    "cover_url": "https://covers.openlibrary.org/b/id/1230299-M.jpg?default=false",
    "isbns": [
-    "0439895294",
-    "987180167X"
+    "0734415869",
+    "9780734415868"
    ],
    "genres": [
     "comics",
@@ -459,8 +459,8 @@
    "author": "Grant Morrison",
    "cover_url": "https://covers.openlibrary.org/b/id/11956378-M.jpg?default=false",
    "isbns": [
-    "140121102X",
-    "9878190153"
+    "9781401209148",
+    "9781401211028"
    ],
    "genres": [
     "comics",
@@ -954,8 +954,8 @@
    "author": "Scott McCloud",
    "cover_url": "https://covers.openlibrary.org/b/id/10679940-M.jpg?default=false",
    "isbns": [
-    "8440653190",
-    "3551748179"
+    "2908981416",
+    "006097625"
    ],
    "genres": [
     "comics",
@@ -1231,18 +1231,17 @@
    "seed": "Berserk"
   },
   {
-   "external_id": "OL20172594W",
+   "external_id": "OL20077708W",
    "title": "Attack on Titan",
    "author": "諫山創",
-   "cover_url": "https://covers.openlibrary.org/b/id/8819326-M.jpg?default=false",
+   "cover_url": "https://covers.openlibrary.org/b/id/8750216-M.jpg?default=false",
    "isbns": [
-    "1612629717",
-    "9781632361813"
+    "8467935677",
+    "9781612629438"
    ],
    "genres": [
     "manga",
     "science_fiction",
-    "horror",
     "fantasy",
     "dystopian"
    ],
@@ -1628,8 +1627,8 @@
    "author": "Tite Kubo",
    "cover_url": "https://covers.openlibrary.org/b/id/2806276-M.jpg?default=false",
    "isbns": [
-    "9781591164418",
-    "9861105891"
+    "8415680783",
+    "9783865805614"
    ],
    "genres": [
     "manga",
