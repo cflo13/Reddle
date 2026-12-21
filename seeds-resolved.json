@@ -1,5 +1,5 @@
 {
- "made": "2026-12-14",
+ "made": "2026-12-21",
  "comics": [
   {
    "external_id": "OL2897798W",
@@ -380,8 +380,8 @@
    "author": "Craig Thompson",
    "cover_url": "https://covers.openlibrary.org/b/id/15167481-M.jpg?default=false",
    "isbns": [
-    "9780571241323",
-    "0571241328"
+    "0571241328",
+    "2203224754"
    ],
    "genres": [
     "comics",
@@ -1055,8 +1055,8 @@
    "author": "Robert Kirkman",
    "cover_url": "https://covers.openlibrary.org/b/id/844977-M.jpg?default=false",
    "isbns": [
-    "9781413194265",
-    "1106900154"
+    "1413194265",
+    "9781413194265"
    ],
    "genres": [
     "comics",
@@ -1334,8 +1334,8 @@
    "author": "浦沢直樹",
    "cover_url": "https://covers.openlibrary.org/b/id/8805127-M.jpg?default=false",
    "isbns": [
-    "9782809488302",
-    "8491467319"
+    "8491467319",
+    "2809488304"
    ],
    "genres": [
     "manga",
