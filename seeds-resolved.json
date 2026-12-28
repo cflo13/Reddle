@@ -1,5 +1,5 @@
 {
- "made": "2026-12-21",
+ "made": "2026-12-28",
  "comics": [
   {
    "external_id": "OL2897798W",
@@ -7,8 +7,8 @@
    "author": "Alan Moore",
    "cover_url": "https://covers.openlibrary.org/b/id/7774899-M.jpg?default=false",
    "isbns": [
-    "0606357424",
-    "9788484311393"
+    "9783866076075",
+    "1852860243"
    ],
    "genres": [
     "comics",
@@ -25,8 +25,8 @@
    "author": "Art Spiegelman",
    "cover_url": "https://covers.openlibrary.org/b/id/10210168-M.jpg?default=false",
    "isbns": [
-    "9788806202347",
-    "0140104143"
+    "0679410384",
+    "9788439504207"
    ],
    "genres": [
     "comics",
@@ -261,8 +261,8 @@
    "author": "Bryan Lee O'Malley",
    "cover_url": "https://covers.openlibrary.org/b/id/960258-M.jpg?default=false",
    "isbns": [
-    "9788499081915",
-    "6054456326"
+    "9786054456321",
+    "6258475957"
    ],
    "genres": [
     "comics",
@@ -316,8 +316,8 @@
    "author": "Jerry Craft",
    "cover_url": "https://covers.openlibrary.org/b/id/12355597-M.jpg?default=false",
    "isbns": [
-    "0062691198",
-    "1982609044"
+    "0062691201",
+    "9780062691194"
    ],
    "genres": [
     "comics",
@@ -380,8 +380,8 @@
    "author": "Craig Thompson",
    "cover_url": "https://covers.openlibrary.org/b/id/15167481-M.jpg?default=false",
    "isbns": [
-    "0571241328",
-    "2203224754"
+    "2203224754",
+    "6058523974"
    ],
    "genres": [
     "comics",
@@ -474,8 +474,8 @@
    "author": "Matt Fraction",
    "cover_url": "https://covers.openlibrary.org/b/id/7855585-M.jpg?default=false",
    "isbns": [
-    "9782809499315",
-    "2809499314"
+    "2809499314",
+    "9780785165620"
    ],
    "genres": [
     "comics",
@@ -619,8 +619,8 @@
    "author": "Alice Oseman",
    "cover_url": "https://covers.openlibrary.org/b/id/9020805-M.jpg?default=false",
    "isbns": [
-    "9781338617450",
-    "3743209365"
+    "9781338617443",
+    "9788408224228"
    ],
    "genres": [
     "comics",
@@ -635,8 +635,8 @@
    "author": "Dav Pilkey",
    "cover_url": "https://covers.openlibrary.org/b/id/7894142-M.jpg?default=false",
    "isbns": [
-    "9781338611946",
-    "9781338114164"
+    "9798855106398",
+    "140714040X"
    ],
    "genres": [
     "comics",
@@ -758,8 +758,8 @@
    "author": "Victoria Jamieson",
    "cover_url": "https://covers.openlibrary.org/b/id/11327078-M.jpg?default=false",
    "isbns": [
-    "9788417108380",
-    "9788364853388"
+    "9788364853388",
+    "0698190599"
    ],
    "genres": [
     "comics",
@@ -888,11 +888,12 @@
    "author": "Tillie Walden",
    "cover_url": "https://covers.openlibrary.org/b/id/9254455-M.jpg?default=false",
    "isbns": [
-    "9781250178145",
-    "1250178142"
+    "1250225973",
+    "9781250178145"
    ],
    "genres": [
     "comics",
+    "young_adult",
     "children",
     "science_fiction",
     "romance"
@@ -1662,8 +1663,8 @@
    "author": "Sui Ishida",
    "cover_url": null,
    "isbns": [
-    "9780606408653",
-    "0606408657"
+    "9789521618703",
+    "9789521618697"
    ],
    "genres": [
     "manga",
